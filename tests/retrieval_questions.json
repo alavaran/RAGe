@@ -1,0 +1,57 @@
+
+[
+  {
+    "id": "good_01",
+    "question": "What is an embedding and how does it represent text?",
+    "expected_sources": ["embeddings.txt"],
+    "expected_answerable": true
+  },
+  {
+    "id": "good_02",
+    "question": "How does RAG work?",
+    "expected_sources": ["rag_overview.txt"],
+    "expected_answerable": true
+  },
+  {
+    "id": "good_03",
+    "question": "What is a vector database and why is it used in RAG?",
+    "expected_sources": ["vector_databases.txt", "rag_overview.txt"],
+    "expected_answerable": true
+  },
+  {
+    "id": "good_04",
+    "question": "What is cosine similarity?",
+    "expected_sources": ["embeddings.txt"],
+    "expected_answerable": true
+  },
+  {
+    "id": "partial_01",
+    "question": "What is the difference between machine learning and deep learning?",
+    "expected_sources": ["machine_learning.txt", "neural_networks.txt"],
+    "expected_answerable": "partial"
+  },
+  {
+    "id": "partial_02",
+    "question": "How does attention mechanism work in transformers?",
+    "expected_sources": ["transformers.txt", "llm_overview.txt"],
+    "expected_answerable": "partial"
+  },
+  {
+    "id": "bad_01",
+    "question": "What is the capital of Mars?",
+    "expected_sources": [],
+    "expected_answerable": false
+  },
+  {
+    "id": "bad_02",
+    "question": "Who will win the next World Cup?",
+    "expected_sources": [],
+    "expected_answerable": false
+  },
+  {
+    "id": "bad_03",
+    "question": "What is my personal bank account balance?",
+    "expected_sources": [],
+    "expected_answerable": false
+  }
+]

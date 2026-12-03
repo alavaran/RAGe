@@ -2,3 +2,5 @@ weaviate-client
 sentence-transformers
 python-dotenv
 pytest
+openai
+python-dotenv
